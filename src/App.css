@@ -1,0 +1,13 @@
+/* small presentational tweaks for logos or spinning marks */
+.logo {
+  height: 4.6rem;
+  padding: 0.6rem;
+  transition: transform 180ms ease, filter 220ms ease;
+}
+.logo:hover{ transform: translateY(-4px); filter: drop-shadow(0 8px 28px rgba(212,175,55,0.18)); }
+
+.card {
+  padding: 2em;
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+}
